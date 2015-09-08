@@ -1,4 +1,4 @@
-# InvertedPendulumBot by LuisHPorras
+#InvertedPendulumBot by LuisHPorras
 
 Welcome to the InvertedPendulumBot wiki!
 
