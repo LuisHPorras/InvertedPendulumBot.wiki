@@ -5,4 +5,4 @@
 
 1 [[Walking through knowledge|1.- Walking through knowledge]]  
 
-2 [[BOM why do we need this|2.- BOM why do we need this]] 
+2 [[BOM why we need this things|2.- BOM why we need this things]] 
